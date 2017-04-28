@@ -17,6 +17,16 @@ This is assuming that no license of Game Maker Studio will be required. All chan
 ## How to change and edit
 Access the file in Atom Puzzler/room_settings.ini
 
+## Limitations
+Each room or level have an atom limitation.
+For example room 1 solution can only contain 3 atoms (adding anymore atoms will crash the game)
+A list below shows atom limitations per room (this is excluding lab rooms)
+
+Room 1 - 
+Room 1 - 
+Room 1 - 
+
+
 ### Properties and Definitions
 ```
 [Properties]
