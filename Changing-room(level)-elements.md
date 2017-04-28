@@ -19,7 +19,7 @@ Access the file in Atom Puzzler/room_settings.ini
 
 ## Limitations
 Each room or level have an atom limitation.
-For example room 1 solution can only contain 3 atoms (adding anymore atoms will crash the game)
+For example room 1 solution can only contain 3 atoms (adding anymore atoms will crash the game)<br/>
 A list below shows atom limitations per room (this is excluding lab rooms)
 
 * Room 1 - 3 atoms
@@ -27,13 +27,11 @@ A list below shows atom limitations per room (this is excluding lab rooms)
 * Room 3 - 4 atoms
 * Room 4 - 4 atoms
 * Room 5 - 3 atoms
-
 * Room 6 - 4 atoms
 * Room 7 - 4 atoms
 * Room 8 - 4 atoms
 * Room 9 - 5 atoms
 * Room 10 - 5 atoms
-
 * Room 11 - 5 atoms
 * Room 12 - 5 atoms
 * Room 13 - 6 atoms
