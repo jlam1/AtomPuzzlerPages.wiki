@@ -3,8 +3,6 @@ A guide for changing properties of each room.
 This is assuming that no license of Game Maker Studio will be required. All changes are made through a text file to edit existing elements within a level.
 
 ## Before Starting
-* Requirements
-   * Text editor
 * Constraints
    * Unable to create or edit the design of any rooms.
 * Things able to change
@@ -15,10 +13,10 @@ This is assuming that no license of Game Maker Studio will be required. All chan
       * Hints
 
 ## How to change and edit
-Access the file in Atom Puzzler/room_settings.ini
+Access the file in "/Atom Puzzler/room_settings.ini"
 
 ## Limitations
-Each room or level have an atom limitation.
+Each room or level have an atom limitation.<br/>
 For example room 1 solution can only contain 3 atoms (adding anymore atoms will crash the game)<br/>
 A list below shows atom limitations per room (this is excluding lab rooms)
 
